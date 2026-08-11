@@ -1,1 +1,2 @@
-arquivo para exercitar git local 
+arquivo para exercitar git local
+sera que foi?
